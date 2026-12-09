@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 23,
+  "revision": 24,
   "releases": [
     {
       "baseVersion": "1.3.7",
@@ -264,6 +264,27 @@
               "url": "https://github.com/Lua-Legal/desktop-release/releases/download/v1.3.11-build.251/Lua-Notetaker-Setup-1.3.11-build.251.exe",
               "sha512": "PPCfIT+nB8wq36hT4rxlQb9RO9UOlXrakFT3JHYS09r28Rn2piMTCz2U96Hq3snFpok7G5Y4325B3XAWBcLA+w==",
               "size": 179656728
+            }
+          }
+        },
+        {
+          "id": "1.3.11/build-252",
+          "version": "1.3.11-build.252",
+          "sourceCommit": "be00b8db87d5e7ea3cdee8cf504a9b182f770dce",
+          "approvedFor": "alpha",
+          "labels": [
+            "1.3.11-alpha.2"
+          ],
+          "artifacts": {
+            "darwin-arm64": {
+              "url": "https://github.com/Lua-Legal/desktop-release/releases/download/v1.3.11-build.252/Lua.Notetaker-darwin-arm64-1.3.11-build.252.zip",
+              "sha512": "Fo1jrfmwjxF9y9Qi2GOpb+f0WERyitu0aFZ8qDGQN0rxr/mz3TN7xrp5fJzeeAmUrj6jxIenDX2cDB0aqRiZxw==",
+              "size": 188844763
+            },
+            "win32-x64": {
+              "url": "https://github.com/Lua-Legal/desktop-release/releases/download/v1.3.11-build.252/Lua-Notetaker-Setup-1.3.11-build.252.exe",
+              "sha512": "QrThTV+dTCGQIIExX90XtbgiGIOCxni7M8KS6U5iLHlpPjmYxd5KdefaAj+Q659tGLVF+pBfSnwfGLa09VGjag==",
+              "size": 179664368
             }
           }
         }
